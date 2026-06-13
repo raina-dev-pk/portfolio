@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raina Sher - Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  scroll-behavior:smooth;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,0.6);
+  padding:12px;
+  text-align:center;
+  backdrop-filter:blur(10px);
+}
+nav a{
+  color:white;
+  margin:10px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* HERO */
+header{
+  text-align:center;
+  padding:90px 20px;
+}
+header h1{
+  font-size:48px;
+  margin:0;
+}
+header p{
+  opacity:0.8;
+}
+
+/* BUTTONS */
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:10px 20px;
+  border-radius:25px;
+  background:#00c6ff;
+  color:black;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* SECTIONS */
+section{
+  padding:70px 20px;
+  text-align:center;
+}
+
+/* CARDS */
+.card{
+  display:inline-block;
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  margin:10px;
+  width:220px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+  transition:0.3s;
+}
+.card:hover{
+  transform:scale(1.08);
+}
+
+/* SKILLS */
+.skill{
+  width:70%;
+  margin:auto;
+  text-align:left;
+}
+.bar{
+  background:#444;
+  border-radius:20px;
+  margin:10px 0;
+}
+.fill{
+  height:10px;
+  border-radius:20px;
+  background:#00c6ff;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<h1>Raina Sher</h1>
+<p>Software Engineer | Web Developer | E-commerce Specialist</p>
+
+<a class="btn" href="#contact">Hire Me</a>
+<a class="btn" href="mailto:sherraina8@gmail.com">Email Me</a>
+<a class="btn" href="https://wa.me/923359523713" target="_blank">WhatsApp Me</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Software Engineer with experience in Digital Commerce and web development. I build modern, responsive websites for businesses and clients.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skill">
+<p>HTML</p>
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+
+<p>CSS</p>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+
+<p>JavaScript</p>
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+
+<p>Bootstrap</p>
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">Furniture Website</div>
+<div class="card">E-commerce Store</div>
+<div class="card">Portfolio Website</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <b>sherraina8@gmail.com</b></p>
+
+<a class="btn" href="mailto:sherraina8@gmail.com">Send Email</a>
+<a class="btn" href="https://wa.me/923359523713" target="_blank">WhatsApp Me</a>
+</section>
+
+<footer>
+<p>© 2026 Raina Sher | Built with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
